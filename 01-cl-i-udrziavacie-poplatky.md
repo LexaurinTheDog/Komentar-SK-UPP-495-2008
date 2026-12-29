@@ -262,6 +262,14 @@ Ustanovenie upravuje **uvedenie do predošlého stavu** pri zmeškaní lehoty na
 
 Príklad: Majiteľ bol v dôsledku vážneho úrazu a hospitalizácie niekoľko mesiacov nespôsobilý konať a nikto iný jeho veci nespravoval; dodatočná lehota uplynula 30. júna. Prekážka zanikla 10. septembra. Žiadosť spolu so zaplatením poplatku musí podať do 10. novembra a najneskôr do 30. júna nasledujúceho roka. Konkurent, ktorý v auguste začal v dobrej viere výrobu, môže vo výrobe pokračovať aj po vyhovení žiadosti.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [8Spv/1/2021](https://obcan.justice.sk/content/public/item/c5d217d9-86c7-4125-b875-18e383bac949) — 31. 3. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Spv-1-2021.md)
+  > „Rovnako ako správny súd i kasačný súd poukazuje na osobitné okolnosti posudzovaného prípadu, v dôsledku ktorých došlo k nezaplateniu udržiavacieho poplatku s následkom zániku patentu. Aj kasačný súd považuje za podstatné, že žalobca v danom čase nadobúdal patent s úmyslom stať sa majiteľom patentu a úmysel žalobcu patent nadobudnúť a ďalej využívať bol nesporný.“
+  >
+  > „Kasačný súd rovnako nemá dôvod pochybovať o tom, že by žalobca nemal záujem zaplatiť udržiavací poplatok za udržiavanie platnosti patentu, čo je základnou podmienkou jeho ochrany.“
+  *Poznámka:* Kasačný súd sa stotožnil so správnym súdom, podľa ktorého úrad pri posúdení žiadosti nezohľadnil okolnosti nadobúdania patentu (prevod patentu počas plynutia lehoty na zaplatenie poplatku).
+
 ### § 11 — Evidencia a kontrola udržiavacích poplatkov
 
 **Znenie predpisu:**
